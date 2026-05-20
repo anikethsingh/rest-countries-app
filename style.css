@@ -1,0 +1,136 @@
+:root{
+    --background-color:#fafafa;
+    --text-color:#111;
+    --elements-color:#fff;
+
+    --shadow1:rgba(0,0,0,0.30);
+    --shadow2:rgba(0,0,0,0.10);
+    --shadow3:rgba(0,0,0,0.20);
+
+    --secondary-text:#555;
+    --placeholder:#999;
+}
+
+body.dark{
+    --background-color:hsl(207,26%,17%);
+    --text-color:white;
+    --elements-color:hsl(209,23%,22%);
+
+    --secondary-text:#ddd;
+    --placeholder:#bbb;
+}
+
+*{
+    box-sizing:border-box;
+    padding:0;
+    margin:0;
+}
+
+body{
+    background:var(--background-color);
+    color:var(--text-color);
+}
+
+.container{
+    box-shadow:0 4px 12px var(--shadow1);
+    padding:1rem;
+    background:var(--elements-color);
+}
+
+.content{
+    max-width:1200px;
+    margin-inline:auto;
+    display:flex;
+    justify-content:space-around;
+}
+
+.containerss{
+    display:flex;
+    flex-wrap:wrap;
+    gap:2.2rem;
+    padding:1rem;
+}
+
+.card{
+    display:block;
+    width:265px;
+    background:var(--elements-color);
+    text-decoration:none;
+    color:inherit;
+    border-radius:8px;
+    overflow:hidden;
+    box-shadow:0 2px 12px var(--shadow2);
+    transition:.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px var(--shadow3);
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h2{
+    font-size:22px;
+    margin-bottom:18px;
+}
+
+.card-content p{
+    line-height:2;
+    color:var(--secondary-text);
+}
+
+.card-content b{
+    color:var(--text-color);
+}
+
+.search-filter-container{
+    margin-top:16px;
+    margin-bottom:48px;
+    display:flex;
+    justify-content:space-evenly;
+}
+
+.search-container{
+    box-shadow:0 0 8px 0 var(--shadow2);
+    max-width:350px;
+    width:100%;
+    border-radius:4px;
+    padding-left:24px;
+    overflow:hidden;
+    background:var(--elements-color);
+    color:var(--text-color);
+}
+
+.search-container input{
+    border:none;
+    outline:none;
+    padding:16px;
+    width:90%;
+    background:inherit;
+    color:inherit;
+}
+
+.search-container input::placeholder{
+    color:var(--placeholder);
+}
+
+.filter-by-region{
+    width:250px;
+    padding:16px;
+    border:none;
+    outline:none;
+    box-shadow:0 0 8px 0 var(--shadow2);
+    border-radius:4px;
+    background:var(--elements-color);
+    color:var(--text-color);
+}

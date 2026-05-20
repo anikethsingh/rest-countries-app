@@ -1,0 +1,77 @@
+:root{
+    --background-color:#fafafa;
+    --text-color:#111;
+    --elements-color:#fff;
+
+    --shadow1:rgba(0,0,0,0.30);
+    --shadow2:rgba(0,0,0,0.10);
+    --shadow3:rgba(0,0,0,0.20);
+
+    --secondary-text:#555;
+    --placeholder:#999;
+}
+
+body.dark{
+    --background-color:hsl(207,26%,17%);
+    --text-color:white;
+    --elements-color:hsl(209,23%,22%);
+
+    --secondary-text:#ddd;
+    --placeholder:#bbb;
+}
+
+.container{
+     box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+     padding: 1rem;
+ }
+  .content{
+    max-width: 1200px;
+    margin-inline: auto; display: flex;
+    justify-content: space-around; 
+
+ }
+ main{
+    margin-top: 1rem;
+ }
+ .blackbtn{
+     box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+     padding: 6px 18px ;
+     border-radius: 5px;
+     margin: 2rem;
+ }
+ .section-details{
+    display: flex;
+    align-items: center;
+    gap:6rem;
+    margin-top: 3rem;
+ }
+ .section-details img{
+    width: 40%;
+ }
+.countrytext{
+    display: flex;
+    flex-direction: column;
+    row-gap: 12px;
+    column-gap: 70px;
+    max-height: 180px;
+    flex-wrap: wrap;
+}
+
+.countrytext p {
+    margin: 0;
+}
+.bordercountry{
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.bordercountry a{
+       box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+     padding: 4px 18px ;
+     border-radius: 5px;
+     margin-inline:0.5rem;
+     text-decoration: none;
+     font-size: 0.8rem;
+} 
